@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Simple Pricing!</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit blanditiis obcaecati dignissimos ratione magnam cumque nobis repudiandae veritatis iusto sit.</p>
+    </div>
+    <div class="card-row">
+        <div class="card-colum" onclick="shine(this)">
+            <div class="card-header">
+                Basic
+            </div>
+            <div class="card-price">
+                <samp class="dollar">$</samp>
+                <samp class="Number">4</samp>
+                <samp class="month">/ month</samp>
+            </div>
+            <div class="card-text">
+                <li> 10 project</li>
+                <li> 10 page</li>
+                <li> 10 MB Disk Space</li>
+            </div>
+            <button onclick="popup()">Buy Now</button>
+        </div>
+                <div class="card-colum" onclick="shine(this)">
+            <div class="card-header">
+                Normal   <span class="discon"> 20% off</span>
+            </div>
+            <div class="card-price">
+                <samp class="dollar">$</samp>
+                <samp class="Number">8</samp>
+                <samp class="month">/ month</samp>
+            </div>
+            <div class="card-text">
+                <li> 20 project</li>
+                <li> 20 page</li>
+                <li> 20 MB Disk Space</li>
+            </div>
+            <button onclick="popup()">Buy Now</button>
+        </div>
+                <div class="card-colum" onclick="shine(this)">
+            <div class="card-header">
+                Extra
+            </div>
+            <div class="card-price">
+                <samp class="dollar">$</samp>
+                <samp class="Number">12</samp>
+                <samp class="month">/ month</samp>
+            </div>
+            <div class="card-text">
+                <li> 40 project</li>
+                <li> 40 page</li>
+                <li> 40 MB Disk Space</li>
+            </div>
+            <button onclick="popup()">Buy Now</button>
+        </div>
+    </div>
+
+    <h2>Frequently quesion ask</h2>
+
+    <div class="foot">
+        <p>Ipsum, dolor?
+            <br>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi, laboriosam.
+        </p>
+        <p>Lorem ipsum?
+            <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, perferendis.
+        </p>
+
+    </div>
+    <script>
+        function popup(){
+            alert("Berhasil")
+        }
+        function shine(z){
+            document.querySelectorAll(".card-colum").forEach(x=>x.classList.remove("art"))
+            z.classList.add("art")
+        }
+    </script>
+</body>
+</html>
